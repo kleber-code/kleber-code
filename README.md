@@ -10,4 +10,4 @@ I write web systems in Python and run the servers they live on. Santa Rita, Braz
 - [Ushka](https://pypi.org/project/ushka/): async Python web framework (alpha, MIT).
 - [/dev/raid](https://github.com/kleber-code/dev-raid): run several coding agents side by side.
 
-[LinkedIn](https://www.linkedin.com/in/kleber-code) · kleber.code@gmail.com
+[LinkedIn](https://www.linkedin.com/in/kleber-code) · contact@kvlabs.tech
